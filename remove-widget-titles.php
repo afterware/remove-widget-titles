@@ -1,9 +1,12 @@
 <?php
 /*
-Plugin Name: Remove Widget Titles
+Plugin Name: Remove Widget Titles — Afterware
+Requires PHP: 8.3.28
+Requires at least: 6.8.3
+Update URI: https://updates.afterware.io/remove-widget-titles
 Plugin URI: http://scratch99.com/wordpress/plugins/remove-widget-titles/
 Description: Removes the title from any widget that has a title starting with the "!" character.
-Version: 1.0
+Version: 1.0.0.1
 Date: 23 November 2011
 Author: Stephen Cronin
 Author URI: http://www.scratch99.com/

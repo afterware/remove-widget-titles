@@ -1,10 +1,11 @@
 === Plugin Name ===
+Requires PHP: 8.3.28
 Contributors: StephenCronin
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=sjc@scratch99.com&currency_code=&amount=&return=&item_name=WP-RemoveWidgetTitles
 Tags: widget, widget titles, hide, remove, usability
-Requires at least: 2.6.0
-Tested up to: 4.8
-Stable tag: 1.0
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 1.0.0.1
 Removes the title from any widget that has a title starting with the "!" character.
 
 == Description ==
@@ -40,6 +41,9 @@ This plugin was originally written for [QPS Media](http://twitter.com/#!/qpsmedi
 Alternatively, you can install the plugin automatically through the WordPress Admin interface by going to Plugins -> Add New and searching for Remove Widget Titles.
 
 == Changelog ==
+
+= 1.0.0.1 =
+* Independent Afterware maintenance release; retains upstream attribution and functionality.
 
 = 1.0 (23 November 2011) =
 * Initial Release
